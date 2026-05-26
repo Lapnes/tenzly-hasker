@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tenzly-hasker"
+version = "1.0.0"
+description = "Tenzly password hash cracker with wordlist support"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "Tenzly"},
+]
+keywords = ["hash", "cracker", "password", "security", "md5", "sha256", "wordlist"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+tenzly-hasker = "tenzly_hasker.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/tenzly/tenzly-hasker"
+Repository = "https://github.com/tenzly/tenzly-hasker"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tenzly_hasker"]
